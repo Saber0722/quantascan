@@ -24,3 +24,6 @@ out/
 .env
 .vscode/
 .idea/
+
+# Office lock files
+~$*
