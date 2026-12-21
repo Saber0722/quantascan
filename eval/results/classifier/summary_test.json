@@ -324,5 +324,265 @@
     "llm_errors": 34,
     "latency_mean_s": 2.45,
     "latency_p95_s": 2.943
+  },
+  "llm-only-coder": {
+    "config": {
+      "model": "qwen2.5-coder:7b",
+      "test_rule": false,
+      "lexical_rule": false,
+      "use_llm": true,
+      "lexical_hint": false,
+      "k_examples": 0,
+      "k_nist": 0,
+      "radius": 12,
+      "num_ctx": 8192,
+      "seed": 7
+    },
+    "n": 481,
+    "keep_metrics": {
+      "tp": 161,
+      "fp": 11,
+      "fn": 77,
+      "precision": 0.936,
+      "recall": 0.6765,
+      "f1": 0.7854
+    },
+    "keep_metrics_excl_test_rows": {
+      "tp": 161,
+      "fp": 10,
+      "fn": 77,
+      "precision": 0.9415,
+      "recall": 0.6765,
+      "f1": 0.7873
+    },
+    "ci95": {
+      "precision": [
+        0.8971,
+        0.9716
+      ],
+      "f1": [
+        0.7392,
+        0.8283
+      ]
+    },
+    "accuracy_4class": 0.8004,
+    "macro_f1_4class": 0.6563,
+    "confusion": {
+      "FP-Context->FP-Context": 75,
+      "FP-Context->FP-Safe": 1,
+      "FP-Context->FP-Test": 3,
+      "FP-Context->TP": 9,
+      "FP-Safe->FP-Safe": 3,
+      "FP-Safe->FP-Test": 1,
+      "FP-Safe->TP": 1,
+      "FP-Test->FP-Context": 3,
+      "FP-Test->FP-Test": 146,
+      "FP-Test->TP": 1,
+      "TP->FP-Context": 50,
+      "TP->FP-Safe": 24,
+      "TP->FP-Test": 3,
+      "TP->TP": 161
+    },
+    "stages": {
+      "llm": 481
+    },
+    "llm_calls": 481,
+    "llm_errors": 0,
+    "latency_mean_s": 2.467,
+    "latency_p95_s": 2.91
+  },
+  "hybrid-qwen3-fs4": {
+    "config": {
+      "model": "qwen3:8b",
+      "test_rule": true,
+      "lexical_rule": true,
+      "use_llm": true,
+      "lexical_hint": true,
+      "k_examples": 4,
+      "k_nist": 0,
+      "radius": 12,
+      "num_ctx": 8192,
+      "seed": 7
+    },
+    "n": 481,
+    "keep_metrics": {
+      "tp": 227,
+      "fp": 11,
+      "fn": 11,
+      "precision": 0.9538,
+      "recall": 0.9538,
+      "f1": 0.9538
+    },
+    "keep_metrics_excl_test_rows": {
+      "tp": 227,
+      "fp": 11,
+      "fn": 11,
+      "precision": 0.9538,
+      "recall": 0.9538,
+      "f1": 0.9538
+    },
+    "ci95": {
+      "precision": [
+        0.9262,
+        0.9786
+      ],
+      "f1": [
+        0.9342,
+        0.9717
+      ]
+    },
+    "accuracy_4class": 0.9543,
+    "macro_f1_4class": 0.8194,
+    "confusion": {
+      "FP-Context->FP-Context": 79,
+      "FP-Context->TP": 9,
+      "FP-Safe->FP-Safe": 3,
+      "FP-Safe->TP": 2,
+      "FP-Test->FP-Test": 150,
+      "TP->FP-Context": 4,
+      "TP->FP-Safe": 7,
+      "TP->TP": 227
+    },
+    "stages": {
+      "llm": 249,
+      "test-path": 150,
+      "lexical": 82
+    },
+    "llm_calls": 249,
+    "llm_errors": 0,
+    "latency_mean_s": 2.992,
+    "latency_p95_s": 3.521
+  },
+  "hybrid-coder-fs4": {
+    "config": {
+      "model": "qwen2.5-coder:7b",
+      "test_rule": true,
+      "lexical_rule": true,
+      "use_llm": true,
+      "lexical_hint": true,
+      "k_examples": 4,
+      "k_nist": 0,
+      "radius": 12,
+      "num_ctx": 8192,
+      "seed": 7
+    },
+    "n": 481,
+    "keep_metrics": {
+      "tp": 200,
+      "fp": 7,
+      "fn": 38,
+      "precision": 0.9662,
+      "recall": 0.8403,
+      "f1": 0.8989
+    },
+    "keep_metrics_excl_test_rows": {
+      "tp": 200,
+      "fp": 7,
+      "fn": 38,
+      "precision": 0.9662,
+      "recall": 0.8403,
+      "f1": 0.8989
+    },
+    "ci95": {
+      "precision": [
+        0.9391,
+        0.9884
+      ],
+      "f1": [
+        0.8667,
+        0.9263
+      ]
+    },
+    "accuracy_4class": 0.9002,
+    "macro_f1_4class": 0.7512,
+    "confusion": {
+      "FP-Context->FP-Context": 80,
+      "FP-Context->FP-Safe": 2,
+      "FP-Context->TP": 6,
+      "FP-Safe->FP-Context": 1,
+      "FP-Safe->FP-Safe": 3,
+      "FP-Safe->TP": 1,
+      "FP-Test->FP-Test": 150,
+      "TP->FP-Context": 23,
+      "TP->FP-Safe": 11,
+      "TP->FP-Test": 4,
+      "TP->TP": 200
+    },
+    "stages": {
+      "llm": 248,
+      "test-path": 150,
+      "lexical": 82,
+      "llm-error": 1
+    },
+    "llm_calls": 249,
+    "llm_errors": 1,
+    "latency_mean_s": 2.802,
+    "latency_p95_s": 3.355
+  },
+  "hybrid-qwen3-fs4-nist2": {
+    "config": {
+      "model": "qwen3:8b",
+      "test_rule": true,
+      "lexical_rule": true,
+      "use_llm": true,
+      "lexical_hint": true,
+      "k_examples": 4,
+      "k_nist": 2,
+      "radius": 12,
+      "num_ctx": 8192,
+      "seed": 7
+    },
+    "n": 481,
+    "keep_metrics": {
+      "tp": 223,
+      "fp": 9,
+      "fn": 15,
+      "precision": 0.9612,
+      "recall": 0.937,
+      "f1": 0.9489
+    },
+    "keep_metrics_excl_test_rows": {
+      "tp": 223,
+      "fp": 9,
+      "fn": 15,
+      "precision": 0.9612,
+      "recall": 0.937,
+      "f1": 0.9489
+    },
+    "ci95": {
+      "precision": [
+        0.9358,
+        0.9831
+      ],
+      "f1": [
+        0.9281,
+        0.968
+      ]
+    },
+    "accuracy_4class": 0.9459,
+    "macro_f1_4class": 0.8068,
+    "confusion": {
+      "FP-Context->FP-Context": 79,
+      "FP-Context->FP-Test": 1,
+      "FP-Context->TP": 8,
+      "FP-Safe->FP-Safe": 3,
+      "FP-Safe->FP-Test": 1,
+      "FP-Safe->TP": 1,
+      "FP-Test->FP-Test": 150,
+      "TP->FP-Context": 6,
+      "TP->FP-Safe": 8,
+      "TP->FP-Test": 1,
+      "TP->TP": 223
+    },
+    "stages": {
+      "llm": 248,
+      "test-path": 150,
+      "lexical": 82,
+      "llm-error": 1
+    },
+    "llm_calls": 249,
+    "llm_errors": 1,
+    "latency_mean_s": 3.444,
+    "latency_p95_s": 3.902
   }
 }

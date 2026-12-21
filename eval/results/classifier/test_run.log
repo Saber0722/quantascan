@@ -183,3 +183,30 @@
   [hybrid-qwen3-fs4-nist2__test] 150/481  1.84s/row
   [hybrid-qwen3-fs4-nist2__test] 175/481  1.85s/row
   [hybrid-qwen3-fs4-nist2__test] 200/481  1.83s/row
+  [hybrid-qwen3-fs4-nist2__test] 225/481  1.86s/row
+  [hybrid-qwen3-fs4-nist2__test] 250/481  1.84s/row
+  [hybrid-qwen3-fs4-nist2__test] 275/481  1.82s/row
+  [hybrid-qwen3-fs4-nist2__test] 300/481  1.77s/row
+  [hybrid-qwen3-fs4-nist2__test] 325/481  1.76s/row
+  [hybrid-qwen3-fs4-nist2__test] 350/481  1.84s/row
+  [hybrid-qwen3-fs4-nist2__test] 375/481  1.87s/row
+  [hybrid-qwen3-fs4-nist2__test] 400/481  1.83s/row
+  [hybrid-qwen3-fs4-nist2__test] 425/481  1.84s/row
+  [hybrid-qwen3-fs4-nist2__test] 450/481  1.83s/row
+  [hybrid-qwen3-fs4-nist2__test] 475/481  1.83s/row
+  [hybrid-qwen3-fs4-nist2__test] 481/481  1.82s/row
+   P=0.9612 R=0.9370 F1=0.9489  P(excl test rows)=0.9612  macroF1=0.8068  llm=249 err=1 lat=3.444
+{
+  "baseline": {
+    "precision_paper_style_excl_test": 0.719,
+    "precision_incl_test": 0.4948,
+    "recall": 1.0,
+    "f1_incl_test": 0.662,
+    "labels": {
+      "TP": 238,
+      "FP-Test": 150,
+      "FP-Context": 88,
+      "FP-Safe": 5
+    }
+  }
+}
