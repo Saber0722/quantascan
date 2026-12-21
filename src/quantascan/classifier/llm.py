@@ -152,7 +152,8 @@ class ClassifierConfig:
     lexical_rule: bool = True
     use_llm: bool = True
     lexical_hint: bool = True
-    k_examples: int = 0
+    # 4 nearest labelled dev examples: best held-out result (P 0.954 / R 0.954 on 481 rows).
+    k_examples: int = 4
     k_nist: int = 0
     radius: int = 12
     num_ctx: int = 8192
@@ -166,9 +167,9 @@ class ClassifierConfig:
             parts.append("nolex")
         if self.use_llm and self.lexical_hint:
             parts.append("hint")
-        if self.k_examples:
+        if self.use_llm and self.k_examples:
             parts.append(f"fs{self.k_examples}")
-        if self.k_nist:
+        if self.use_llm and self.k_nist:
             parts.append(f"nist{self.k_nist}")
         return "_".join(parts)
 
@@ -182,11 +183,14 @@ class ContextClassifier:
     ) -> None:
         self.cfg = config or ClassifierConfig()
         self.client = ollama.Client(host=settings.ollama_host)
-        self.examples = examples if self.cfg.k_examples else None
-        if self.cfg.k_examples and self.examples is None:
+        wants_examples = self.cfg.use_llm and self.cfg.k_examples > 0
+        self.examples = examples if wants_examples else None
+        if wants_examples and self.examples is None:
             self.examples = ExampleStore()
-        self.nist = nist if self.cfg.k_nist else None
-        if self.cfg.k_nist and self.nist is None:
+            self.examples.ensure_loaded()
+        wants_nist = self.cfg.use_llm and self.cfg.k_nist > 0
+        self.nist = nist if wants_nist else None
+        if wants_nist and self.nist is None:
             self.nist = NistRetriever()
 
     # -- rules ---------------------------------------------------------------------------

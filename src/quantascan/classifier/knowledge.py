@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import contextlib
 import hashlib
+import json
 import re
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
@@ -37,6 +38,8 @@ _NOISE = re.compile(
     r"|^\s*This publication is available free of charge.*$",
     re.IGNORECASE,
 )
+
+FEWSHOT_FILE = settings.data_dir / "fewshot" / "dev_examples_v1.jsonl"
 
 # nomic-embed-text expects task prefixes.
 _DOC, _QUERY = "search_document: ", "search_query: "
@@ -177,6 +180,18 @@ class ExampleStore:
     def reset(self) -> None:
         self.client.delete_collection(self.name)
         self.col = _collection(self.client, self.name)
+
+    def ensure_loaded(self, path: Path | None = None) -> int:
+        """Index the shipped few-shot pool if the store does not already hold exactly it."""
+        path = path or FEWSHOT_FILE
+        if not path.exists():
+            return self.col.count()
+        rows = [json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x]
+        ids = {r["id"] for r in rows}
+        if self.col.count() == len(ids) and set(self.col.get(include=[])["ids"]) == ids:
+            return self.col.count()
+        self.reset()
+        return self.add((r["id"], r["text"], r["label"]) for r in rows)
 
     def add(self, items: Iterable[tuple[str, str, str]]) -> int:
         """items: (id, rendered context, label)."""

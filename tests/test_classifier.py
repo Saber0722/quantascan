@@ -114,7 +114,7 @@ def test_rule_stages(tmp_path: Path, rel: str, role: str, expected: str):
 def test_prompt_contains_family_and_hint(tmp_path: Path):
     (tmp_path / "k.py").write_text("from x import Ed448\n", encoding="utf-8")
     ctx = extract(tmp_path, "k.py", 1)
-    clf = ContextClassifier(ClassifierConfig())
+    clf = ContextClassifier(ClassifierConfig(k_examples=0))
     msgs, evidence = clf.build_messages(ctx, "Ed25519", "import")
     user = msgs[1]["content"]
     assert "EdDSA (Ed25519, Ed448)" in user
@@ -137,6 +137,19 @@ def test_nist_cleaning_and_chunking():
     assert len(chunks) >= 4 and all(len(c) <= 1500 for c in chunks)
 
 
+def test_default_is_few_shot_and_pool_is_dev_only():
+    import json
+
+    from quantascan.classifier.knowledge import FEWSHOT_FILE
+
+    assert ClassifierConfig().k_examples == 4
+    rows = [json.loads(x) for x in FEWSHOT_FILE.read_text(encoding="utf-8").splitlines() if x]
+    assert len(rows) == 170
+    assert {r["label"] for r in rows} <= {"TP", "FP-Context", "FP-Safe", "FP-Test"}
+    assert all(r["text"].startswith("Flagged algorithm:") for r in rows)
+
+
 def test_config_tag():
     assert ClassifierConfig(model="qwen3:8b", k_examples=4).tag() == "qwen3-8b_hint_fs4"
     assert ClassifierConfig(use_llm=False).tag() == "rules"
+    assert ClassifierConfig(model="qwen3:8b").tag() == "qwen3-8b_hint_fs4"

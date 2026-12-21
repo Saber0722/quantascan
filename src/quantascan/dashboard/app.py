@@ -411,7 +411,7 @@ def _pipeline_strip() -> None:
     steps = [
         ("1", "Discovery", "54 Semgrep rules · configs · certificates · dependencies"),
         ("2", "Reachability", "CodeQL call graph → exposure of each code finding"),
-        ("3", "Context classifier", "test-path & comment rules → local LLM (Ollama)"),
+        ("3", "Context classifier", "test-path & comment rules → local LLM + 4 retrieved examples"),
         ("4", "NIST guidance", "retrieval over FIPS 203/204/205 and IR 8547"),
         ("5", "Prioritise & CBOM", "Mosca risk score, CycloneDX CBOM (Phase 3)"),
     ]
@@ -742,17 +742,18 @@ def _migration_plan(report: ScanReport) -> None:
 
 
 # ---------------------------------------------------------------------------------------------
+DEFAULT_CONFIG = "hybrid-qwen3-fs4"
 CONFIG_NAMES = {
     "baseline": "Baseline: regex scanner, keeps everything",
     "rules": "Rules only (test path + comment/docstring)",
-    "hybrid-qwen3": "Hybrid: rules → qwen3:8b",
-    "hybrid-coder": "Hybrid: rules → qwen2.5-coder:7b",
+    "hybrid-qwen3-fs4": "Default: rules → qwen3:8b + 4 retrieved examples",
+    "hybrid-qwen3": "Rules → qwen3:8b (zero-shot)",
+    "hybrid-coder": "Rules → qwen2.5-coder:7b (zero-shot)",
     "llm-hint-qwen3": "Test rule → qwen3:8b (+ lexical hint)",
     "llm-only-qwen3": "qwen3:8b alone",
     "llm-only-coder": "qwen2.5-coder:7b alone",
-    "hybrid-qwen3-fs4": "Hybrid qwen3 + 4 retrieved examples",
-    "hybrid-coder-fs4": "Hybrid coder + 4 retrieved examples",
-    "hybrid-qwen3-fs4-nist2": "Hybrid qwen3 + examples + NIST passages",
+    "hybrid-coder-fs4": "Rules → qwen2.5-coder:7b + 4 examples",
+    "hybrid-qwen3-fs4-nist2": "Rules → qwen3:8b + examples + NIST passages",
 }
 
 
@@ -794,7 +795,9 @@ def page_benchmarks() -> None:
                 "Mean latency (s)": None,
             }
         ]
-        for name, s in summ.items():
+        order = [n for n in CONFIG_NAMES if n in summ] + [n for n in summ if n not in CONFIG_NAMES]
+        for name in order:
+            s = summ[name]
             if name == "baseline":
                 continue
             m = s["keep_metrics"]
@@ -811,7 +814,7 @@ def page_benchmarks() -> None:
         table = pd.DataFrame(rows)
         num = ["Precision", "Recall", "F1", "4-class macro-F1", "Mean latency (s)"]
         table[num] = table[num].apply(pd.to_numeric, errors="coerce")
-        main = summ.get("hybrid-qwen3")
+        main = summ.get(DEFAULT_CONFIG)
         rules = summ.get("rules")
         k = st.columns(4)
         k[0].metric(
@@ -826,7 +829,7 @@ def page_benchmarks() -> None:
                 "QuantaScan precision",
                 f"{m['precision']:.3f}",
                 delta=f"{m['precision'] - base.get('precision_incl_test', 0):+.3f} vs baseline",
-                help="Hybrid: test-path and comment rules, then qwen3:8b (the default pipeline)",
+                help="Default pipeline: test-path and comment rules, then qwen3:8b with 4 retrieved labelled examples",
             )
             k[2].metric(
                 "QuantaScan recall",
@@ -884,11 +887,11 @@ def page_benchmarks() -> None:
         )
 
         st.markdown("##### Confusion matrix")
-        names = [n for n in summ if n != "baseline"]
+        names = [n for n in order if n != "baseline"]
         pick = st.selectbox(
             "Configuration",
             names,
-            index=names.index("hybrid-qwen3") if "hybrid-qwen3" in names else 0,
+            index=names.index(DEFAULT_CONFIG) if DEFAULT_CONFIG in names else 0,
             format_func=lambda n: CONFIG_NAMES.get(n, n),
         )
         conf = summ[pick]["confusion"]
@@ -981,8 +984,9 @@ def page_about() -> None:
         "- **Test-path rule**: files under `tests/`, `test_*.py`, `*_test.go`, `*Test.java` → *Test code*\n"
         "- **Lexical rule**: the flagged line is only a comment or docstring → *Not real use*\n"
         "- **Local LLM** (qwen3:8b via Ollama, temperature 0, JSON schema output): the numbered "
-        "code window, enclosing function and a lexical hint → *Genuine*, *Not real use* or "
-        "*Non-security use*, with a one-sentence rationale"
+        "code window, enclosing function, a lexical hint and the 4 most similar labelled examples "
+        "(retrieved with nomic-embed-text) → *Genuine*, *Not real use* or *Non-security use*, "
+        "with a one-sentence rationale"
     )
 
 

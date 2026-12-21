@@ -6,9 +6,14 @@ LLM-augmented cryptographic discovery and quantum-risk prioritisation for post-q
 QuantaScan finds quantum-vulnerable cryptography (RSA, ECC, DH, DSA, …) in Python, Java and Go
 code, dependencies, configuration files and certificates. It then:
 
-1. filters false positives with a **local LLM** (Ollama) grounded in NIST FIPS 203/204/205,
-2. ranks findings with a **Mosca-inequality quantum-risk score**, and
-3. emits a **CycloneDX CBOM** and migration report mapping each finding to ML-KEM / ML-DSA / SLH-DSA.
+1. filters false positives with deterministic rules plus a **local LLM** (Ollama) shown similar
+   labelled examples,
+2. rates how exposed each code finding is from a **CodeQL call graph**,
+3. maps every finding to its NIST post-quantum replacement with citations retrieved from
+   FIPS 203/204/205 and IR 8547, and (Phase 3) ranks findings with a **Mosca-inequality risk
+   score** and emits a **CycloneDX CBOM**.
+
+New to the project? Start with [docs/PROJECT_OVERVIEW.md](docs/PROJECT_OVERVIEW.md).
 
 ## Project phases
 
@@ -24,15 +29,17 @@ code, dependencies, configuration files and certificates. It then:
 src/quantascan/
   cli.py            Typer CLI (`quantascan ...`)
   config.py         settings (env-overridable), CodeQL env workaround
-  discovery/        Semgrep/CodeQL runners, dependency/config/cert scanners
-  classifier/       Ollama-based context classifier + NIST retrieval
-  risk/             Mosca-based quantum-risk scoring
-  cbom/             CycloneDX CBOM + migration report
+  discovery/        Semgrep runner, dependency/config/certificate scanners
+  classifier/       context classifier (rules + Ollama), lexical analysis, retrieval stores
+  reachability/     CodeQL call-graph exposure
+  risk/, cbom/      Phase 3 (Mosca score, CycloneDX CBOM): not built yet
   dashboard/        Streamlit app
-rules/semgrep/      custom Semgrep rules per language (+ generic for configs)
+rules/semgrep/      custom Semgrep rules per language
+queries/codeql/     QL queries for functions and call edges (Python, Java, Go)
+data/fewshot/       labelled dev-split examples the classifier retrieves (committed)
 data/external/      fetched benchmarks + NIST PDFs (git-ignored; see scripts/fetch_external.py)
-data/labelled/      our own labelled dataset (committed)
-data/corpus/        target repos for scanning (git-ignored)
+data/corpus/        benchmark repos checked out for evaluation (git-ignored)
+demo/               fictional payments-service used for demos
 eval/               evaluation scripts + results
 tests/              pytest suite; tests/fixtures holds small vulnerable/safe samples
 ```
@@ -47,7 +54,7 @@ tests/              pytest suite; tests/fixtures holds small vulnerable/safe sam
 | Go | 1.27.5 | `F:\Dev\Go` (for CodeQL Go extraction) |
 | Java (Temurin) | 17 | pre-installed |
 | Ollama | 0.40.25 | `F:\Dev\Ollama`, models in `F:\Dev\ollama-models` (`OLLAMA_MODELS`) |
-| Models | `qwen2.5-coder:7b` (classifier), `qwen3:8b` (comparison), `nomic-embed-text` (embeddings) | |
+| Models | `qwen3:8b` (classifier), `qwen2.5-coder:7b` (comparison), `nomic-embed-text` (embeddings) | |
 
 GPU: RTX 4060 Laptop, 8 GB VRAM: all chosen models fit fully on GPU at Q4.
 

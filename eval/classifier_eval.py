@@ -40,17 +40,17 @@ CODER, QWEN3 = "qwen2.5-coder:7b", "qwen3:8b"
 
 # name -> config. "hybrid" = rules short-circuit, LLM decides the remaining code lines.
 CONFIGS: dict[str, ClassifierConfig] = {
-    "rules": ClassifierConfig(use_llm=False),
+    "rules": ClassifierConfig(use_llm=False, k_examples=0),
     "llm-only-coder": ClassifierConfig(
-        model=CODER, test_rule=False, lexical_rule=False, lexical_hint=False
+        model=CODER, test_rule=False, lexical_rule=False, lexical_hint=False, k_examples=0
     ),
     "llm-only-qwen3": ClassifierConfig(
-        model=QWEN3, test_rule=False, lexical_rule=False, lexical_hint=False
+        model=QWEN3, test_rule=False, lexical_rule=False, lexical_hint=False, k_examples=0
     ),
-    "llm-hint-coder": ClassifierConfig(model=CODER, test_rule=True, lexical_rule=False),
-    "llm-hint-qwen3": ClassifierConfig(model=QWEN3, test_rule=True, lexical_rule=False),
-    "hybrid-coder": ClassifierConfig(model=CODER),
-    "hybrid-qwen3": ClassifierConfig(model=QWEN3),
+    "llm-hint-coder": ClassifierConfig(model=CODER, lexical_rule=False, k_examples=0),
+    "llm-hint-qwen3": ClassifierConfig(model=QWEN3, lexical_rule=False, k_examples=0),
+    "hybrid-coder": ClassifierConfig(model=CODER, k_examples=0),
+    "hybrid-qwen3": ClassifierConfig(model=QWEN3, k_examples=0),
     "hybrid-coder-fs4": ClassifierConfig(model=CODER, k_examples=4),
     "hybrid-qwen3-fs4": ClassifierConfig(model=QWEN3, k_examples=4),
     "hybrid-coder-fs4-nist2": ClassifierConfig(model=CODER, k_examples=4, k_nist=2),

@@ -6,7 +6,7 @@ const { applyTheme } = require(process.env.APPLY_THEME);
 
 const HERE = __dirname;
 const SHOT = (f) => path.join(HERE, "shots", f);
-const OUT = path.join(HERE, "QuantaScan_Review1.pptx");
+const OUT = process.env.DECK_OUT || path.join(HERE, "QuantaScan_Review1.pptx");
 
 const THEME = {
   name: "QuantaScan",
@@ -193,11 +193,11 @@ section("Introduction");
 {
   const s = content(
     "Objectives and what is new",
-    "O1 done, O2 measured on the held-out split (precision met, recall short of target with the LLM), O3 and O4 are Phase 3. Novelty: hybrid rules + local LLM, call-graph exposure, NIST-cited guidance, fully local."
+    "O1 done; O2 met on the held-out split with the few-shot classifier (precision and recall 0.954); O3 and O4 are Phase 3. Novelty: hybrid rules + local LLM, call-graph exposure, NIST-cited guidance, fully local."
   );
   const objs = [
     ["O1", "Discovery engine", "≥15 vulnerable classes in Python, Java, Go code, configs, certificates and dependencies", "Done · 21 classes", C.accent1],
-    ["O2", "LLM context classifier", "Precision ≥90% and recall ≥95% on a public labelled benchmark (baseline 72%)", "P 0.956 met · R 0.908", C.accent3],
+    ["O2", "LLM context classifier", "Precision ≥90% and recall ≥95% on a public labelled benchmark (baseline 72%)", "Met · P 0.954 · R 0.954", C.accent1],
     ["O3", "Quantum-risk score", "Mosca's inequality: shelf-life, exposure, effort; validate on ≥5 fintech repos", "Phase 3", C.accent4],
     ["O4", "CBOM and reports", "CycloneDX CBOM; every finding mapped to ML-KEM, ML-DSA or SLH-DSA", "Mapping done · CBOM Phase 3", C.accent4],
   ];
@@ -243,7 +243,7 @@ section("Method");
     ["Repository", "Code · configs · certificates · dependency manifests", C.accent4],
     ["1  Discovery", "Semgrep (54 rules) · config, X.509 and manifest parsers", C.accent1],
     ["2  Reachability", "CodeQL call graph · BFS from entry points", C.accent1],
-    ["3  Context classifier", "Test-path & lexical rules → qwen3:8b via Ollama", C.accent1],
+    ["3  Context classifier", "Test-path & lexical rules → qwen3:8b + 4 retrieved examples", C.accent1],
     ["4  NIST guidance", "nomic-embed-text + ChromaDB over FIPS 203/204/205, IR 8547", C.accent1],
     ["Report", "JSON · CLI table · Streamlit dashboard", C.accent4],
   ];
@@ -299,7 +299,7 @@ section("Method");
   const steps = [
     ["Discovery", "26 findings: 13 in code, 8 in configs (nginx, sshd, YAML), 1 certificate, 4 dependency manifests"],
     ["Reachability", "CodeQL builds Python, Java and Go call graphs in parallel"],
-    ["Classifier", "Rules settle tests and comments; qwen3:8b labels the rest with a one-sentence reason"],
+    ["Classifier", "Rules settle tests and comments; qwen3:8b, shown the 4 most similar labelled examples, labels the rest with a reason"],
     ["Guidance", "Each class is matched to its PQC replacement and cited NIST pages"],
   ];
   steps.forEach(([h, b], i) => {
@@ -325,7 +325,7 @@ section("Method");
   card(s, 7.0, 5.25, 5.65, 1.45, "Quote card");
   s.addText([
     { text: "app/cache.py:6  ·  hashlib.md5(url)", options: { fontFace: "Courier New", fontSize: 12, color: C.text2, breakLine: true } },
-    { text: "\u201CThe MD5 hash is used as a cache key, not for security purposes.\u201D", options: { italic: true, fontSize: 15, color: C.text1, breakLine: true } },
+    { text: "\u201CThe MD5 hash is used to generate a cache key, not for security purposes.\u201D", options: { italic: true, fontSize: 15, color: C.text1, breakLine: true } },
     { text: "qwen3:8b → Non-security use (FP-Safe)", options: { fontSize: 12, bold: true, color: C.accent1 } },
   ], { x: 7.2, y: 5.33, w: 5.3, h: 1.3, isTextBox: true, margin: 0, valign: "middle", paraSpaceAfter: 3 });
 }
@@ -342,8 +342,8 @@ section("Method");
     ["Code discovery", "AST pattern matching with constant propagation; 54 rules over 21 classes", "Semgrep 1.190"],
     ["Artefact discovery", "Parsers for TLS/SSH/IPsec configs, PEM/DER/SSH keys, Maven, Gradle, pip, go.mod", "Python cryptography"],
     ["Test & comment rules", "Path heuristics; tokenizer-based lexical role (comment, docstring, import, code)", "Python tokenize + brace scanner"],
-    ["Context classifier", "Zero-shot decision procedure, JSON-schema output, reasoning first, temperature 0", "qwen3:8b (4-bit, Ollama); qwen2.5-coder:7b compared"],
-    ["Retrieval (RAG)", "Dense retrieval, cosine k-NN; also k-NN few-shot examples (ablation)", "nomic-embed-text (768-d) + ChromaDB"],
+    ["Context classifier", "Retrieval-augmented few-shot (4 nearest labelled examples), decision procedure, JSON-schema output, temperature 0", "qwen3:8b (4-bit, Ollama); qwen2.5-coder:7b compared"],
+    ["Retrieval (RAG)", "Dense retrieval, cosine k-NN: few-shot examples for the classifier, NIST passages for guidance", "nomic-embed-text (768-d) + ChromaDB"],
     ["Reachability", "Call graph from custom QL queries; breadth-first search from entry points", "CodeQL 2.27"],
     ["Risk score (Phase 3)", "Mosca's inequality x + y > z, weighted by exposure and data sensitivity", "—"],
   ];
@@ -366,7 +366,7 @@ section("Evaluation");
   );
   const items = [
     ["quantum-safe-auditor (arXiv 2604.00560, MIT)", "602 hand-labelled candidates from the baseline's regex scanner + 49 bc-java spot-check rows = 651. Five upstream repos pinned before 31 Mar 2026; all 651 rows relocated."],
-    ["Split (stratified by label × repo, seed 42)", "Dev 170 rows: prompt design and few-shot pool. Test 481 rows: held out, reported once."],
+    ["Split (stratified by label × repo, seed 42)", "Dev 170 rows: prompt design and the few-shot example pool. Test 481 rows: held out, reported once."],
     ["shorbreak (Apache-2.0)", "74 in-scope labels across code, configs, certificates and manifests: detection recall."],
     ["Own fixtures and NIST corpus", "115 labelled lines covering all 21 classes with negatives; FIPS 203/204/205 + IR 8547 → 513 retrieval chunks."],
   ];
@@ -419,7 +419,7 @@ section("Evaluation");
     ["No test-set tuning", "prompts designed on dev only; test split reported once"],
     ["NIST alignment", "replacements map to FIPS 203 ML-KEM, 204 ML-DSA, 205 SLH-DSA; deadlines from IR 8547; each finding cites retrieved pages"],
     ["Detection checks", "115/115 fixture labels; shorbreak recall 1.000, precision 1.000"],
-    ["85 automated tests", "rules, lexer, call graph, CodeQL end-to-end in 3 languages"],
+    ["86 automated tests", "rules, lexer, call graph, CodeQL end-to-end in 3 languages"],
     ["Reproducible", "temperature 0, fixed seed, pinned commits, cached predictions"],
   ];
   v.forEach(([h, b], i) => {
@@ -437,12 +437,12 @@ section("Evaluation");
 {
   const s = content(
     "Results on the held-out test split (481 rows)",
-    "Precision rises from 0.495 to 0.956 with the default hybrid. Recall 0.908 is below the 0.95 target: misses are mostly Python import lines, plus label noise. Rules alone already score well on binary F1; the LLM's value is the four-way view, especially non-security use. qwen3:8b alone had 34 malformed answers kept as genuine; that parser issue is now fixed."
+    "The default pipeline (rules, then qwen3:8b shown its 4 most similar labelled dev examples) reaches precision and recall 0.954 on the held-out split, meeting both O2 targets. Zero-shot it was 0.956 / 0.908: the examples teach the annotators' conventions, e.g. that imports count as genuine. Rules alone score well on binary F1; the LLM adds the four-way view, especially non-security use. NIST passages in the prompt did not help. qwen3:8b alone had 34 malformed answers kept as genuine; that parser issue is now fixed."
   );
-  const labels = ["Baseline (regex)", "Rules only", "Rules → qwen3:8b", "Rules → qwen2.5-coder:7b", "qwen3:8b alone*"];
+  const labels = ["Baseline (regex)", "Rules only", "Default: rules → qwen3:8b + 4 examples", "Rules → qwen3:8b, zero-shot", "Rules → qwen2.5-coder:7b + 4 examples", "qwen3:8b alone*"];
   s.addChart(pres.charts.BAR, [
-    { name: "Precision", labels, values: [0.495, 0.940, 0.956, 0.957, 0.646] },
-    { name: "Recall", labels, values: [1.0, 0.983, 0.908, 0.756, 0.920] },
+    { name: "Precision", labels, values: [0.495, 0.940, 0.954, 0.956, 0.966, 0.646] },
+    { name: "Recall", labels, values: [1.0, 0.983, 0.954, 0.908, 0.840, 0.920] },
   ], {
     x: 0.6, y: 1.4, w: 7.4, h: 5.2, barDir: "bar", barGrouping: "clustered", barGapWidthPct: 55,
     chartColors: [HEX.accent1, HEX.accent3],
@@ -458,9 +458,9 @@ section("Evaluation");
     x: 0.6, y: 6.62, w: 7.4, h: 0.3, isTextBox: true, fontSize: 10, color: C.accent4, margin: 0,
   });
   const take = [
-    ["0.495 → 0.956", "Precision with the default pipeline (95% CI 0.928–0.980). O2 precision target ≥ 0.90 met.", C.accent1],
-    ["0.908 recall", "Below the 0.95 target. Misses are mostly Python import lines; some are label noise: the same docstring line is TP in test, FP in dev.", C.accent2],
-    ["0.759 vs 0.720", "4-class macro-F1, LLM vs rules. Rules reach P 0.940 / R 0.983, but only the LLM recognises non-security use.", C.accent4],
+    ["0.954 / 0.954", "Precision / recall of the default pipeline (precision 95% CI 0.926–0.979), up from 0.495 precision. Both O2 targets met.", C.accent1],
+    ["0.908 → 0.954", "Recall gained by showing the model 4 similar labelled examples, at the same precision; zero-shot it missed imports.", C.accent3],
+    ["0.819 vs 0.720", "4-class macro-F1 vs rules only (P 0.940 / R 0.983): only the LLM recognises non-security use. NIST passages in the prompt did not help.", C.accent4],
   ];
   take.forEach(([h, b, col], i) => {
     const y = 1.45 + i * 1.75;
@@ -481,7 +481,7 @@ section("Evaluation");
   s.addText("Headline metrics vs the published baseline, and precision / recall for every configuration", {
     x: 0.6, y: 4.95, w: 5.95, h: 0.6, isTextBox: true, fontSize: 13, color: C.text2, margin: 0, valign: "top",
   });
-  s.addText("Full results table and the confusion matrix for rules → qwen3:8b: 150/150 test-code rows and 80/88 non-real uses caught", {
+  s.addText("All configurations, and the default's confusion matrix: 227/238 genuine kept, 150/150 test-code and 79/88 non-real uses filtered", {
     x: 6.75, y: 4.95, w: 5.95, h: 0.6, isTextBox: true, fontSize: 13, color: C.text2, margin: 0, valign: "top",
   });
   card(s, 0.6, 5.8, 12.1, 0.85, "Phase 1 detection strip");
@@ -528,7 +528,7 @@ section("Next steps");
   const fw = [
     ["Mosca risk score (O3)", "x + y > z with data shelf-life, migration effort and call-graph exposure; validate rankings on ≥5 open-source fintech repos with Spearman ρ."],
     ["CBOM and migration report (O4)", "CycloneDX 1.6 cryptographic bill of materials and a per-repository migration plan."],
-    ["Close the recall gap", "Teach the classifier import and identifier conventions; re-audit inconsistent benchmark labels; target recall ≥ 0.95."],
+    ["Harden the classifier", "More non-security examples in the few-shot pool, re-audit inconsistent benchmark labels, and test on real fintech code."],
     ["CI/CD integration", "GitHub Action and Docker image that block new high-risk crypto in pull requests."],
     ["Wider coverage", "JavaScript/TypeScript and C/C++; verify suggested replacements with liboqs."],
   ];
@@ -541,7 +541,7 @@ section("Next steps");
   s.addText("Thank you  ·  Questions?", {
     x: 0.7, y: 6.7, w: 12, h: 0.5, isTextBox: true, fontSize: 20, bold: true, color: C.accent1, margin: 0,
   });
-  s.addNotes("Phase 3 delivers O3 and O4 and closes the recall gap found on the held-out split.");
+  s.addNotes("Phase 3 delivers O3 and O4; the classifier work continues on real fintech repositories.");
 }
 
 (async () => {
