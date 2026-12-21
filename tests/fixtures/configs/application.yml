@@ -1,0 +1,13 @@
+server:
+  port: 8443
+  ssl:
+    enabled-protocols: TLSv1,TLSv1.2   # expect: tls-legacy-version
+    ciphers: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384   # expect: tls-classical-kex
+security:
+  jwt:
+    algorithm: RS256   # expect: jwt-classical-alg
+    hmac-fallback: HS256
+  signing:
+    key-type: RSA_2048   # expect: rsa-keygen
+docs:
+  note: "We migrated off RSA and ECDSA last year"

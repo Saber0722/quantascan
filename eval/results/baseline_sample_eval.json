@@ -1,0 +1,55 @@
+{
+  "upstream_commits": {
+    "python-ecdsa": "d547d92f4f9341ae53731ea7e5e9eb40889775d8",
+    "python-rsa": "42b0e14ffbeeb9d99d1037e6440a2cc61780e4ea",
+    "bc-java": "63dee3db03ebc34496f4479281ff03b5d349c203",
+    "python-jose": "018b310ddb8b50dcfd09a0c152117835a21dd656"
+  },
+  "rows_in_scope": 594,
+  "rows_unlocated": 0,
+  "by_label": {
+    "TP": {
+      "located": 290,
+      "flagged": 22
+    },
+    "FP-Test": {
+      "located": 188,
+      "flagged": 24
+    },
+    "FP-Context": {
+      "located": 110,
+      "flagged": 1
+    },
+    "FP-Safe": {
+      "located": 6,
+      "flagged": 1
+    }
+  },
+  "tp_recall": 0.0759,
+  "fp_context_flag_rate": 0.0091,
+  "fp_safe_flag_rate": 0.1667,
+  "fp_test_flag_rate": 0.1277,
+  "precision_excl_test": 0.9167,
+  "precision_incl_test": 0.4583,
+  "tp_recall_by_algorithm": {
+    "3DES": "0/4",
+    "AES-128": "0/3",
+    "DH": "0/3",
+    "DSA": "1/7",
+    "ECDH": "0/11",
+    "ECDSA": "5/98",
+    "Ed25519": "0/22",
+    "MD5": "0/8",
+    "PKCS1v15": "3/9",
+    "RC4": "0/6",
+    "RSA": "12/104",
+    "RSA-1024": "0/2",
+    "SHA-1": "1/8",
+    "X25519": "0/5"
+  },
+  "baseline": {
+    "precision_excl_test": 0.7198,
+    "recall": 1.0
+  },
+  "window_lines": 2
+}

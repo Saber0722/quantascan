@@ -1,0 +1,132 @@
+# QuantaScan - Python JWT, TLS, weak symmetric ciphers and hashes.
+rules:
+  # ---------------------------------------------------------------- JWT / JOSE
+  - id: qs-py-jwt-alg
+    languages: [python]
+    severity: WARNING
+    message: "alg=$ALG"
+    metadata: {qs_class: jwt-classical-alg, qs_resolver: jwt-alg, qs_library: jwt}
+    patterns:
+      - pattern-either:
+          - pattern: jwt.encode(..., algorithm=$ALG, ...)
+          - pattern: jwt.decode(..., algorithms=[..., $ALG, ...], ...)
+          - pattern: jose.jwt.encode(..., algorithm=$ALG, ...)
+          - pattern: jose.jwt.decode(..., algorithms=[..., $ALG, ...], ...)
+          - pattern: jose.jws.sign(..., algorithm=$ALG, ...)
+          - pattern: jwt.PyJWT().encode(..., algorithm=$ALG, ...)
+      - metavariable-regex:
+          metavariable: $ALG
+          regex: ^["'](RS|PS|ES)(256|384|512|256K)["']$|^["']EdDSA["']$
+
+  - id: qs-py-jose-alg-constant
+    languages: [python]
+    severity: WARNING
+    message: "alg=$ALG"
+    metadata: {qs_class: jwt-classical-alg, qs_resolver: jwt-alg, qs_library: python-jose}
+    patterns:
+      - pattern: jose.constants.ALGORITHMS.$ALG
+      - metavariable-regex:
+          metavariable: $ALG
+          regex: ^(RS|PS|ES)(256|384|512)$
+
+  - id: qs-py-jwt-alg-setting
+    languages: [python]
+    severity: WARNING
+    message: "alg=$ALG"
+    metadata: {qs_class: jwt-classical-alg, qs_resolver: jwt-alg, qs_library: settings}
+    patterns:
+      - pattern: $VAR = $ALG
+      - metavariable-regex:
+          metavariable: $VAR
+          regex: (?i).*(jwt|jws|token|alg).*
+      - metavariable-regex:
+          metavariable: $ALG
+          regex: ^["'](RS|PS|ES)(256|384|512)["']$|^["']EdDSA["']$
+
+  # ---------------------------------------------------------------- TLS
+  - id: qs-py-tls-legacy-protocol
+    languages: [python]
+    severity: WARNING
+    message: "alg=$V"
+    metadata: {qs_class: tls-legacy-version, qs_resolver: tls-version, qs_library: ssl}
+    patterns:
+      - pattern-either:
+          - pattern: ssl.$V
+          - pattern: ssl.TLSVersion.$V
+      - metavariable-regex:
+          metavariable: $V
+          regex: ^(PROTOCOL_TLSv1|PROTOCOL_TLSv1_1|PROTOCOL_SSLv2|PROTOCOL_SSLv3|TLSv1|TLSv1_1|SSLv3)$
+
+  - id: qs-py-tls-ecdh-curve
+    languages: [python]
+    severity: ERROR
+    message: "alg=$C"
+    metadata: {qs_class: tls-classical-kex, qs_resolver: tls-groups, qs_library: ssl}
+    pattern: $CTX.set_ecdh_curve($C)
+
+  - id: qs-py-tls-ciphers
+    languages: [python]
+    severity: ERROR
+    message: "alg=$C"
+    metadata: {qs_class: tls-classical-kex, qs_resolver: tls-ciphers, qs_library: ssl}
+    patterns:
+      - pattern: $CTX.set_ciphers($C)
+      - metavariable-regex:
+          metavariable: $C
+          regex: ^["'].*["']$
+
+  # ---------------------------------------------------------------- weak symmetric
+  - id: qs-py-weak-cipher
+    languages: [python]
+    severity: WARNING
+    message: "alg=$A"
+    metadata: {qs_class: weak-symmetric, qs_resolver: weak-cipher, qs_library: multiple}
+    patterns:
+      - pattern-either:
+          - pattern: Crypto.Cipher.$A.new(...)
+          - pattern: Cryptodome.Cipher.$A.new(...)
+          - pattern: cryptography.hazmat.primitives.ciphers.algorithms.$A(...)
+          - pattern: cryptography.hazmat.decrepit.ciphers.algorithms.$A(...)
+      - metavariable-regex:
+          metavariable: $A
+          regex: ^(DES|DES3|TripleDES|ARC4|ARC2|Blowfish|CAST|CAST5|IDEA|RC2|SEED)$
+
+  - id: qs-py-aes-128-key
+    languages: [python]
+    severity: INFO
+    message: "size=128"
+    metadata: {qs_class: aes-128, qs_primitive: AES-128, qs_library: cryptography}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.ciphers.aead.AESGCM.generate_key(bit_length=128)
+      - pattern: cryptography.hazmat.primitives.ciphers.aead.AESGCM.generate_key(128)
+      - pattern: cryptography.hazmat.primitives.ciphers.aead.AESCCM.generate_key(bit_length=128)
+      - pattern: cryptography.hazmat.primitives.ciphers.aead.AESCCM.generate_key(128)
+
+  # ---------------------------------------------------------------- weak hashes
+  - id: qs-py-weak-hash
+    languages: [python]
+    severity: WARNING
+    message: "alg=$H"
+    metadata: {qs_class: weak-hash, qs_resolver: weak-hash, qs_library: multiple}
+    patterns:
+      - pattern-either:
+          - pattern: hashlib.$H(...)
+          - pattern: Crypto.Hash.$H.new(...)
+          - pattern: Cryptodome.Hash.$H.new(...)
+          - pattern: cryptography.hazmat.primitives.hashes.$H()
+      - pattern-not: hashlib.$H(..., usedforsecurity=False, ...)
+      - metavariable-regex:
+          metavariable: $H
+          regex: ^(md5|sha1|MD5|SHA1|MD4|MD2|md4)$
+
+  - id: qs-py-weak-hash-new
+    languages: [python]
+    severity: WARNING
+    message: "alg=$H"
+    metadata: {qs_class: weak-hash, qs_resolver: weak-hash, qs_library: hashlib}
+    patterns:
+      - pattern: hashlib.new($H, ...)
+      - pattern-not: hashlib.new($H, ..., usedforsecurity=False, ...)
+      - metavariable-regex:
+          metavariable: $H
+          regex: (?i)^["'](md5|sha1|sha-1|md4)["']$

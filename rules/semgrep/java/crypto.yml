@@ -1,0 +1,115 @@
+# QuantaScan - Java (JCA/JCE, BouncyCastle lightweight API, JWT libraries, TLS).
+# JCA algorithm strings are mapped to classes in Python (resolver "jca-<api>") so the mapping
+# is unit-testable; Semgrep constant propagation resolves variables and static final fields.
+rules:
+  - id: qs-java-jca-getinstance
+    languages: [java]
+    severity: WARNING
+    message: "api=$API|alg=$ALG"
+    metadata: {qs_resolver: jca, qs_library: JCA}
+    patterns:
+      - pattern-either:
+          - pattern: $API.getInstance("$ALG", ...)
+          - pattern: java.security.$API.getInstance("$ALG", ...)
+          - pattern: javax.crypto.$API.getInstance("$ALG", ...)
+          - pattern: javax.net.ssl.$API.getInstance("$ALG", ...)
+      - metavariable-regex:
+          metavariable: $API
+          regex: ^(KeyPairGenerator|Signature|Cipher|KeyAgreement|MessageDigest|KeyFactory|KeyGenerator|SSLContext|Mac)$
+
+  - id: qs-java-aes-128-keygen
+    languages: [java]
+    severity: INFO
+    message: "size=$SIZE"
+    metadata: {qs_class: aes-128, qs_primitive: AES-128, qs_library: JCA}
+    patterns:
+      - pattern-inside: |
+          $KG = KeyGenerator.getInstance("AES", ...);
+          ...
+      - pattern: $KG.init(128, ...)
+
+  - id: qs-java-secretkeyspec-weak
+    languages: [java]
+    severity: WARNING
+    message: "alg=$ALG"
+    metadata: {qs_class: weak-symmetric, qs_resolver: weak-cipher, qs_library: JCA}
+    patterns:
+      - pattern: new SecretKeySpec($K, "$ALG")
+      - metavariable-regex:
+          metavariable: $ALG
+          regex: (?i)^(DES|DESede|TripleDES|RC4|ARCFOUR|RC2|Blowfish)$
+
+  - id: qs-java-named-parameter-spec
+    languages: [java]
+    severity: WARNING
+    message: "alg=$N"
+    metadata: {qs_resolver: named-curve, qs_library: JCA}
+    patterns:
+      - pattern: NamedParameterSpec.$N
+      - metavariable-regex:
+          metavariable: $N
+          regex: ^(X25519|X448|ED25519|ED448)$
+
+  - id: qs-java-bouncycastle-lightweight
+    languages: [java]
+    severity: WARNING
+    message: "alg=$T"
+    metadata: {qs_resolver: bc-class, qs_library: BouncyCastle}
+    patterns:
+      - pattern: new $T(...)
+      - metavariable-regex:
+          metavariable: $T
+          regex: ^(RSAKeyPairGenerator|RSAEngine|RSABlindedEngine|RSADigestSigner|RSAKeyGenerationParameters|ECKeyPairGenerator|ECDSASigner|ECNRSigner|ECDHBasicAgreement|ECDHCBasicAgreement|ECDHUnifiedAgreement|ECMQVBasicAgreement|DHBasicAgreement|DHKeyPairGenerator|DHParametersGenerator|DSASigner|DSAKeyPairGenerator|DSAParametersGenerator|Ed25519Signer|Ed25519ctxSigner|Ed25519phSigner|Ed25519KeyPairGenerator|Ed448Signer|Ed448KeyPairGenerator|X25519Agreement|X25519KeyPairGenerator|X448Agreement|X448KeyPairGenerator|ElGamalEngine|ElGamalKeyPairGenerator|DESedeEngine|DESEngine|RC4Engine|BlowfishEngine|MD5Digest|SHA1Digest|RSASSASigner|RSASSAVerifier|RSAEncrypter|RSADecrypter|ECDSAVerifier|ECDHEncrypter|ECDHDecrypter|Ed25519Verifier|X25519Encrypter)$
+
+  # ---------------------------------------------------------------- JWT
+  - id: qs-java-jwt-alg
+    languages: [java]
+    severity: WARNING
+    message: "alg=$A"
+    metadata: {qs_class: jwt-classical-alg, qs_resolver: jwt-alg, qs_library: jwt}
+    patterns:
+      - pattern-either:
+          - pattern: SignatureAlgorithm.$A
+          - pattern: Jwts.SIG.$A
+          - pattern: JWSAlgorithm.$A
+          - pattern: AlgorithmIdentifiers.$A
+      - metavariable-regex:
+          metavariable: $A
+          regex: ^(RS|PS|ES)(256|384|512)$|^EdDSA$|^Ed25519$|^RSA_USING_SHA(256|384|512)$|^ECDSA_USING_P(256|384|521)_CURVE_AND_SHA(256|384|512)$
+
+  - id: qs-java-auth0-jwt
+    languages: [java]
+    severity: WARNING
+    message: "alg=$M"
+    metadata: {qs_class: jwt-classical-alg, qs_resolver: jwt-alg, qs_library: java-jwt}
+    patterns:
+      - pattern: Algorithm.$M(...)
+      - metavariable-regex:
+          metavariable: $M
+          regex: ^(RSA|ECDSA)(256|384|512)$
+
+  # ---------------------------------------------------------------- TLS
+  - id: qs-java-tls-enabled-protocols
+    languages: [java]
+    severity: WARNING
+    message: "alg=$P"
+    metadata: {qs_class: tls-legacy-version, qs_resolver: tls-version, qs_library: JSSE}
+    patterns:
+      - pattern-either:
+          - pattern: $S.setEnabledProtocols(new String[]{..., "$P", ...})
+          - pattern: $S.setProtocols(new String[]{..., "$P", ...})
+      - metavariable-regex:
+          metavariable: $P
+          regex: ^(TLSv1|TLSv1\.1|SSLv3|SSLv2Hello)$
+
+  # ---------------------------------------------------------------- weak hash helpers
+  - id: qs-java-digestutils-weak
+    languages: [java]
+    severity: WARNING
+    message: "alg=$M"
+    metadata: {qs_class: weak-hash, qs_resolver: weak-hash, qs_library: commons-codec}
+    patterns:
+      - pattern: DigestUtils.$M(...)
+      - metavariable-regex:
+          metavariable: $M
+          regex: ^(md5|md5Hex|sha1|sha1Hex|sha|shaHex|getMd5Digest|getSha1Digest)$

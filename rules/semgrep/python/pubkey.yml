@@ -1,0 +1,219 @@
+# QuantaScan - Python public-key cryptography (Shor-vulnerable)
+# Message convention: "|"-separated key=value pairs parsed by discovery/semgrep_runner.py.
+# Metadata: qs_class / qs_primitive / qs_library, or qs_resolver for value-dependent mapping.
+rules:
+  # ---------------------------------------------------------------- RSA
+  - id: qs-py-rsa-keygen
+    languages: [python]
+    severity: WARNING
+    message: "size=$SIZE"
+    metadata: {qs_class: rsa-keygen, qs_primitive: RSA, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.rsa.generate_private_key(..., key_size=$SIZE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.rsa.generate_private_key($E, $SIZE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.rsa.generate_private_key(...)
+      - pattern: Crypto.PublicKey.RSA.generate($SIZE, ...)
+      - pattern: Cryptodome.PublicKey.RSA.generate($SIZE, ...)
+      - pattern: rsa.newkeys($SIZE, ...)
+      - pattern: OpenSSL.crypto.PKey().generate_key(OpenSSL.crypto.TYPE_RSA, $SIZE)
+      - pattern: $PK.generate_key(OpenSSL.crypto.TYPE_RSA, $SIZE)
+
+  - id: qs-py-rsa-key-load
+    languages: [python]
+    severity: WARNING
+    message: "load"
+    metadata: {qs_class: rsa-keygen, qs_primitive: RSA, qs_library: multiple}
+    pattern-either:
+      - pattern: Crypto.PublicKey.RSA.import_key(...)
+      - pattern: Crypto.PublicKey.RSA.importKey(...)
+      - pattern: Crypto.PublicKey.RSA.construct(...)
+      - pattern: Cryptodome.PublicKey.RSA.import_key(...)
+      - pattern: Cryptodome.PublicKey.RSA.construct(...)
+      - pattern: rsa.PrivateKey.load_pkcs1(...)
+      - pattern: rsa.PublicKey.load_pkcs1(...)
+      - pattern: rsa.PublicKey.load_pkcs1_openssl_pem(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.rsa.RSAPublicNumbers(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.rsa.RSAPrivateNumbers(...)
+
+  - id: qs-py-rsa-encryption
+    languages: [python]
+    severity: ERROR
+    message: "encrypt"
+    metadata: {qs_class: rsa-encryption, qs_primitive: RSA, qs_library: multiple}
+    pattern-either:
+      - pattern: $K.encrypt($D, cryptography.hazmat.primitives.asymmetric.padding.$P(...))
+      - pattern: $K.decrypt($D, cryptography.hazmat.primitives.asymmetric.padding.$P(...))
+      - pattern: Crypto.Cipher.PKCS1_OAEP.new(...)
+      - pattern: Crypto.Cipher.PKCS1_v1_5.new(...)
+      - pattern: Cryptodome.Cipher.PKCS1_OAEP.new(...)
+      - pattern: Cryptodome.Cipher.PKCS1_v1_5.new(...)
+      - pattern: rsa.encrypt(...)
+      - pattern: rsa.decrypt(...)
+
+  - id: qs-py-rsa-signature
+    languages: [python]
+    severity: WARNING
+    message: "sign"
+    metadata: {qs_class: rsa-signature, qs_primitive: RSA, qs_library: multiple}
+    pattern-either:
+      - pattern: $K.sign($D, cryptography.hazmat.primitives.asymmetric.padding.$P(...), ...)
+      - pattern: $K.verify($S, $D, cryptography.hazmat.primitives.asymmetric.padding.$P(...), ...)
+      - pattern: Crypto.Signature.pkcs1_15.new(...)
+      - pattern: Crypto.Signature.PKCS1_v1_5.new(...)
+      - pattern: Crypto.Signature.pss.new(...)
+      - pattern: Crypto.Signature.PKCS1_PSS.new(...)
+      - pattern: Cryptodome.Signature.pkcs1_15.new(...)
+      - pattern: Cryptodome.Signature.pss.new(...)
+      - pattern: rsa.sign(...)
+      - pattern: rsa.verify(...)
+      - pattern: rsa.sign_hash(...)
+
+  # ---------------------------------------------------------------- EC
+  - id: qs-py-ec-keygen
+    languages: [python]
+    severity: WARNING
+    message: "curve=$CURVE"
+    metadata: {qs_class: ec-keygen, qs_primitive: EC, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.ec.generate_private_key($CURVE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.ec.derive_private_key($V, $CURVE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.ec.EllipticCurvePublicKey.from_encoded_point($CURVE, ...)
+      - pattern: Crypto.PublicKey.ECC.generate(curve=$CURVE, ...)
+      - pattern: Cryptodome.PublicKey.ECC.generate(curve=$CURVE, ...)
+      - pattern: Crypto.PublicKey.ECC.import_key(...)
+      - pattern: Cryptodome.PublicKey.ECC.import_key(...)
+
+  - id: qs-py-ecdsa
+    languages: [python]
+    severity: WARNING
+    message: "curve=$CURVE"
+    metadata: {qs_class: ecdsa-signature, qs_primitive: ECDSA, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.ec.ECDSA(...)
+      - pattern: Crypto.Signature.DSS.new(...)
+      - pattern: Cryptodome.Signature.DSS.new(...)
+      - pattern: ecdsa.SigningKey.generate(curve=$CURVE, ...)
+      - pattern: ecdsa.SigningKey.generate(...)
+      - pattern: ecdsa.SigningKey.from_string(...)
+      - pattern: ecdsa.SigningKey.from_pem(...)
+      - pattern: ecdsa.SigningKey.from_der(...)
+      - pattern: ecdsa.SigningKey.from_secret_exponent(...)
+      - pattern: ecdsa.VerifyingKey.from_string(...)
+      - pattern: ecdsa.VerifyingKey.from_pem(...)
+      - pattern: ecdsa.VerifyingKey.from_der(...)
+      - pattern: ecdsa.keys.SigningKey.generate(...)
+
+  - id: qs-py-ecdh
+    languages: [python]
+    severity: ERROR
+    message: "ecdh"
+    metadata: {qs_class: ecdh-key-agreement, qs_primitive: ECDH, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.ec.ECDH()
+      - pattern: ecdsa.ECDH(...)
+      - pattern: ecdsa.ecdh.ECDH(...)
+      - pattern: Crypto.Protocol.DH.key_agreement(...)
+      - pattern: Cryptodome.Protocol.DH.key_agreement(...)
+
+  # ---------------------------------------------------------------- Edwards / Montgomery
+  - id: qs-py-eddsa
+    languages: [python]
+    severity: WARNING
+    message: "eddsa"
+    metadata: {qs_class: eddsa-signature, qs_primitive: Ed25519, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.ed25519.Ed25519PrivateKey.generate()
+      - pattern: cryptography.hazmat.primitives.asymmetric.ed25519.Ed25519PrivateKey.from_private_bytes(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.ed25519.Ed25519PublicKey.from_public_bytes(...)
+      - pattern: nacl.signing.SigningKey(...)
+      - pattern: nacl.signing.SigningKey.generate()
+      - pattern: nacl.signing.VerifyKey(...)
+      - pattern: Crypto.Signature.eddsa.new(...)
+      - pattern: Cryptodome.Signature.eddsa.new(...)
+
+  - id: qs-py-ed448
+    languages: [python]
+    severity: WARNING
+    message: "eddsa"
+    metadata: {qs_class: eddsa-signature, qs_primitive: Ed448, qs_library: cryptography}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.ed448.Ed448PrivateKey.generate()
+      - pattern: cryptography.hazmat.primitives.asymmetric.ed448.Ed448PrivateKey.from_private_bytes(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.ed448.Ed448PublicKey.from_public_bytes(...)
+
+  - id: qs-py-x25519
+    languages: [python]
+    severity: ERROR
+    message: "xdh"
+    metadata: {qs_class: xdh-key-agreement, qs_primitive: X25519, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.x25519.X25519PrivateKey.generate()
+      - pattern: cryptography.hazmat.primitives.asymmetric.x25519.X25519PrivateKey.from_private_bytes(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.x25519.X25519PublicKey.from_public_bytes(...)
+      - pattern: nacl.public.PrivateKey(...)
+      - pattern: nacl.public.PrivateKey.generate()
+      - pattern: nacl.public.Box(...)
+      - pattern: nacl.public.SealedBox(...)
+
+  - id: qs-py-x448
+    languages: [python]
+    severity: ERROR
+    message: "xdh"
+    metadata: {qs_class: xdh-key-agreement, qs_primitive: X448, qs_library: cryptography}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.x448.X448PrivateKey.generate()
+      - pattern: cryptography.hazmat.primitives.asymmetric.x448.X448PrivateKey.from_private_bytes(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.x448.X448PublicKey.from_public_bytes(...)
+
+  # ---------------------------------------------------------------- DH / DSA / ElGamal
+  - id: qs-py-dh
+    languages: [python]
+    severity: ERROR
+    message: "size=$SIZE"
+    metadata: {qs_class: dh-key-agreement, qs_primitive: DH, qs_library: cryptography}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.dh.generate_parameters(..., key_size=$SIZE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.dh.generate_parameters($G, $SIZE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.dh.generate_parameters(...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.dh.DHParameterNumbers(...)
+
+  - id: qs-py-dsa
+    languages: [python]
+    severity: WARNING
+    message: "size=$SIZE"
+    metadata: {qs_class: dsa-signature, qs_primitive: DSA, qs_library: multiple}
+    pattern-either:
+      - pattern: cryptography.hazmat.primitives.asymmetric.dsa.generate_private_key(..., key_size=$SIZE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.dsa.generate_private_key($SIZE, ...)
+      - pattern: cryptography.hazmat.primitives.asymmetric.dsa.generate_parameters(...)
+      - pattern: Crypto.PublicKey.DSA.generate($SIZE, ...)
+      - pattern: Cryptodome.PublicKey.DSA.generate($SIZE, ...)
+      - pattern: Crypto.PublicKey.DSA.import_key(...)
+      - pattern: $PK.generate_key(OpenSSL.crypto.TYPE_DSA, $SIZE)
+
+  - id: qs-py-elgamal
+    languages: [python]
+    severity: ERROR
+    message: "elgamal"
+    metadata: {qs_class: elgamal, qs_primitive: ElGamal, qs_library: pycryptodome}
+    pattern-either:
+      - pattern: Crypto.PublicKey.ElGamal.generate(...)
+      - pattern: Crypto.PublicKey.ElGamal.construct(...)
+      - pattern: Cryptodome.PublicKey.ElGamal.generate(...)
+      - pattern: Cryptodome.PublicKey.ElGamal.construct(...)
+
+  # ---------------------------------------------------------------- SSH (paramiko)
+  - id: qs-py-paramiko-key
+    languages: [python]
+    severity: WARNING
+    message: "alg=$T"
+    metadata: {qs_class: ssh-classical, qs_resolver: ssh-key-class, qs_library: paramiko}
+    patterns:
+      - pattern-either:
+          - pattern: paramiko.$T.generate(...)
+          - pattern: paramiko.$T.from_private_key_file(...)
+          - pattern: paramiko.$T.from_private_key(...)
+          - pattern: paramiko.$T(...)
+      - metavariable-regex:
+          metavariable: $T
+          regex: ^(RSAKey|DSSKey|ECDSAKey|Ed25519Key)$

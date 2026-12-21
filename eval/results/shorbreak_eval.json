@@ -1,0 +1,11 @@
+{
+  "labels_in_scope": 74,
+  "findings_in_scope": 74,
+  "tp_labels": 74,
+  "fn_labels": 0,
+  "fp_findings": 0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "false_negatives": [],
+  "false_positives": []
+}

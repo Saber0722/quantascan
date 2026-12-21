@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#222222"
+textColor = "#efefef"
+borderColor = "#2e2e2e"
+
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

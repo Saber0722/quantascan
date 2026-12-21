@@ -1,0 +1,4 @@
+name: quantascan/java-reach
+version: 0.1.0
+dependencies:
+  codeql/java-all: "*"

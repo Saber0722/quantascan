@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local data / large artefacts (re-fetch with scripts/fetch_benchmarks.ps1)
+data/external/
+data/corpus/*
+!data/corpus/.gitkeep
+data/vectorstore/
+data/datasets/
+codeql-db*/
+out/
+*.sarif
+
+# Env
+.env
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+dependencies {
+    implementation 'io.jsonwebtoken:jjwt-api:0.12.5'   // expect: crypto-dependency
+    implementation 'org.slf4j:slf4j-api:2.0.13'
+}

@@ -1,0 +1,5 @@
+# expect comments mark crypto-providing packages
+cryptography>=42.0   # expect: crypto-dependency
+requests==2.32.0
+PyJWT[crypto]==2.8.0   # expect: crypto-dependency
+ecdsa==0.19.0   # expect: crypto-dependency

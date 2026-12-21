@@ -1,0 +1,75 @@
+[project]
+name = "quantascan"
+version = "0.1.0"
+description = "LLM-augmented cryptographic discovery and quantum-risk prioritisation for post-quantum migration"
+readme = "README.md"
+authors = [
+    { name = "Saber", email = "c.aakash.dev@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # CLI + core models
+    "typer>=0.12",
+    "rich>=13.7",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+    # Discovery: dependency manifests, X.509 certs, XML build files
+    "cryptography>=43",
+    "packaging>=24",
+    "defusedxml>=0.7",
+    # LLM context classifier (local models via Ollama only) + retrieval over NIST FIPS
+    "ollama>=0.4",
+    "langchain>=0.3",
+    "langchain-ollama>=0.2",
+    "langchain-chroma>=0.2",
+    "langchain-text-splitters>=0.3",
+    "chromadb>=0.5",
+    "pypdf>=5.0",
+    # CBOM output
+    "cyclonedx-python-lib>=8",
+    # Evaluation
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    # Dashboard
+    "streamlit>=1.38",
+    "plotly>=5.22",
+]
+
+[project.scripts]
+quantascan = "quantascan.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+    "ruff>=0.6",
+]
+# Note: Semgrep is installed as an isolated uv tool (`uv tool install semgrep`)
+# and invoked as a subprocess, because its pinned deps conflict with streamlit/langchain.
+
+[build-system]
+requires = ["uv_build>=0.10.4,<0.11.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["tests/fixtures", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["typer.Argument", "typer.Option"]
+
+[tool.ruff.lint.per-file-ignores]
+# long regexes / lookup tables read better unwrapped
+"src/quantascan/discovery/*.py" = ["E501"]
+"tests/*.py" = ["E501"]
+"src/quantascan/dashboard/*.py" = ["E501"]  # UI copy strings
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

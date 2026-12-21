@@ -1,0 +1,7 @@
+{
+  "python-ecdsa": "d547d92f4f9341ae53731ea7e5e9eb40889775d8",
+  "python-rsa": "42b0e14ffbeeb9d99d1037e6440a2cc61780e4ea",
+  "bc-java": "63dee3db03ebc34496f4479281ff03b5d349c203",
+  "python-jose": "018b310ddb8b50dcfd09a0c152117835a21dd656",
+  "node-jsonwebtoken": "cf33b5f59a19ceffafba84ccc47a0e9107ff1abd"
+}

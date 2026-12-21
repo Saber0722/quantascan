@@ -1,0 +1,220 @@
+# QuantaScan - Go (stdlib crypto/*, x/crypto, golang-jwt, crypto/tls).
+# Semgrep resolves import aliases, so `ed "crypto/ed25519"` still matches ed25519.*.
+rules:
+  - id: qs-go-rsa-keygen
+    languages: [go]
+    severity: WARNING
+    message: "size=$SIZE"
+    metadata: {qs_class: rsa-keygen, qs_primitive: RSA, qs_library: crypto/rsa}
+    pattern-either:
+      - pattern: rsa.GenerateKey($R, $SIZE)
+      - pattern: rsa.GenerateMultiPrimeKey($R, $N, $SIZE)
+      - pattern: x509.ParsePKCS1PrivateKey(...)
+      - pattern: x509.ParsePKCS1PublicKey(...)
+
+  - id: qs-go-rsa-encryption
+    languages: [go]
+    severity: ERROR
+    message: "encrypt"
+    metadata: {qs_class: rsa-encryption, qs_primitive: RSA, qs_library: crypto/rsa}
+    pattern-either:
+      - pattern: rsa.EncryptOAEP(...)
+      - pattern: rsa.DecryptOAEP(...)
+      - pattern: rsa.EncryptPKCS1v15(...)
+      - pattern: rsa.DecryptPKCS1v15(...)
+      - pattern: rsa.DecryptPKCS1v15SessionKey(...)
+
+  - id: qs-go-rsa-signature
+    languages: [go]
+    severity: WARNING
+    message: "sign"
+    metadata: {qs_class: rsa-signature, qs_primitive: RSA, qs_library: crypto/rsa}
+    pattern-either:
+      - pattern: rsa.SignPSS(...)
+      - pattern: rsa.SignPKCS1v15(...)
+      - pattern: rsa.VerifyPSS(...)
+      - pattern: rsa.VerifyPKCS1v15(...)
+
+  - id: qs-go-ecdsa
+    languages: [go]
+    severity: WARNING
+    message: "curve=$CURVE"
+    metadata: {qs_class: ecdsa-signature, qs_primitive: ECDSA, qs_library: crypto/ecdsa}
+    pattern-either:
+      - pattern: ecdsa.GenerateKey($CURVE, ...)
+      - pattern: ecdsa.Sign(...)
+      - pattern: ecdsa.SignASN1(...)
+      - pattern: ecdsa.Verify(...)
+      - pattern: ecdsa.VerifyASN1(...)
+      - pattern: x509.ParseECPrivateKey(...)
+
+  - id: qs-go-elliptic-curve
+    languages: [go]
+    severity: WARNING
+    message: "curve=$C"
+    metadata: {qs_class: ec-keygen, qs_primitive: EC, qs_library: crypto/elliptic}
+    patterns:
+      - pattern-not-inside: ecdsa.GenerateKey(...)
+      - pattern: elliptic.$C()
+      - metavariable-regex:
+          metavariable: $C
+          regex: ^(P224|P256|P384|P521)$
+
+  - id: qs-go-ecdh
+    languages: [go]
+    severity: ERROR
+    message: "alg=$C"
+    metadata: {qs_resolver: go-ecdh, qs_library: crypto/ecdh}
+    patterns:
+      - pattern: ecdh.$C()
+      - metavariable-regex:
+          metavariable: $C
+          regex: ^(P256|P384|P521|X25519)$
+
+  - id: qs-go-ed25519
+    languages: [go]
+    severity: WARNING
+    message: "eddsa"
+    metadata: {qs_class: eddsa-signature, qs_primitive: Ed25519, qs_library: crypto/ed25519}
+    pattern-either:
+      - pattern: ed25519.GenerateKey(...)
+      - pattern: ed25519.NewKeyFromSeed(...)
+      - pattern: ed25519.Sign(...)
+      - pattern: ed25519.Verify(...)
+
+  - id: qs-go-x25519-xcrypto
+    languages: [go]
+    severity: ERROR
+    message: "xdh"
+    metadata: {qs_class: xdh-key-agreement, qs_primitive: X25519, qs_library: x/crypto/curve25519}
+    pattern-either:
+      - pattern: curve25519.X25519(...)
+      - pattern: curve25519.ScalarMult(...)
+      - pattern: curve25519.ScalarBaseMult(...)
+      - pattern: box.GenerateKey(...)
+      - pattern: box.Seal(...)
+
+  - id: qs-go-dsa
+    languages: [go]
+    severity: WARNING
+    message: "dsa"
+    metadata: {qs_class: dsa-signature, qs_primitive: DSA, qs_library: crypto/dsa}
+    pattern-either:
+      - pattern: dsa.GenerateParameters(...)
+      - pattern: dsa.GenerateKey(...)
+      - pattern: dsa.Sign(...)
+
+  - id: qs-go-md5
+    languages: [go]
+    severity: WARNING
+    message: "md5"
+    metadata: {qs_class: weak-hash, qs_primitive: MD5, qs_library: crypto/md5}
+    pattern-either:
+      - pattern: md5.New()
+      - pattern: md5.Sum(...)
+
+  - id: qs-go-sha1
+    languages: [go]
+    severity: WARNING
+    message: "sha1"
+    metadata: {qs_class: weak-hash, qs_primitive: SHA-1, qs_library: crypto/sha1}
+    pattern-either:
+      - pattern: sha1.New()
+      - pattern: sha1.Sum(...)
+
+  - id: qs-go-des
+    languages: [go]
+    severity: WARNING
+    message: "des"
+    metadata: {qs_class: weak-symmetric, qs_primitive: DES, qs_library: crypto/des}
+    pattern: des.NewCipher(...)
+
+  - id: qs-go-3des
+    languages: [go]
+    severity: WARNING
+    message: "3des"
+    metadata: {qs_class: weak-symmetric, qs_primitive: 3DES, qs_library: crypto/des}
+    pattern: des.NewTripleDESCipher(...)
+
+  - id: qs-go-rc4
+    languages: [go]
+    severity: WARNING
+    message: "rc4"
+    metadata: {qs_class: weak-symmetric, qs_primitive: RC4, qs_library: crypto/rc4}
+    pattern: rc4.NewCipher(...)
+
+  - id: qs-go-blowfish
+    languages: [go]
+    severity: WARNING
+    message: "blowfish"
+    metadata: {qs_class: weak-symmetric, qs_primitive: Blowfish, qs_library: x/crypto/blowfish}
+    pattern-either:
+      - pattern: blowfish.NewCipher(...)
+      - pattern: blowfish.NewSaltedCipher(...)
+
+  - id: qs-go-tls-curve
+    languages: [go]
+    severity: ERROR
+    message: "alg=$C"
+    metadata: {qs_class: tls-classical-kex, qs_resolver: tls-groups, qs_library: crypto/tls}
+    patterns:
+      - pattern-either:
+          - pattern-inside: '[]tls.CurveID{...}'
+          - pattern-inside: 'tls.Config{...}'
+          - pattern-inside: '$X.CurvePreferences = $V'
+      - pattern: tls.$C
+      - metavariable-regex:
+          metavariable: $C
+          regex: ^(CurveP256|CurveP384|CurveP521|X25519)$
+
+  - id: qs-go-tls-legacy-version
+    languages: [go]
+    severity: WARNING
+    message: "alg=$V"
+    metadata: {qs_class: tls-legacy-version, qs_resolver: tls-version, qs_library: crypto/tls}
+    patterns:
+      - pattern-either:
+          - pattern-inside: 'tls.Config{...}'
+          - pattern-inside: '$X.MinVersion = $V'
+          - pattern-inside: '$X.MaxVersion = $V'
+      - pattern: tls.$V
+      - metavariable-regex:
+          metavariable: $V
+          regex: ^(VersionTLS10|VersionTLS11|VersionSSL30)$
+
+  - id: qs-go-tls-classical-suite
+    languages: [go]
+    severity: ERROR
+    message: "alg=$S"
+    metadata: {qs_class: tls-classical-kex, qs_resolver: tls-ciphers, qs_library: crypto/tls}
+    patterns:
+      - pattern-either:
+          - pattern-inside: '[]uint16{...}'
+          - pattern-inside: 'tls.Config{...}'
+          - pattern-inside: '$X.CipherSuites = $V'
+      - pattern: tls.$S
+      - metavariable-regex:
+          metavariable: $S
+          regex: ^TLS_(ECDHE|DHE|RSA)_.*
+
+  - id: qs-go-jwt-alg
+    languages: [go]
+    severity: WARNING
+    message: "alg=$M"
+    metadata: {qs_class: jwt-classical-alg, qs_resolver: jwt-alg, qs_library: golang-jwt}
+    patterns:
+      - pattern: jwt.$M
+      - metavariable-regex:
+          metavariable: $M
+          regex: ^SigningMethod(RS|PS|ES)(256|384|512)$|^SigningMethodEdDSA$
+
+  - id: qs-go-ssh-classical
+    languages: [go]
+    severity: WARNING
+    message: "alg=$K"
+    metadata: {qs_class: ssh-classical, qs_resolver: ssh-key-class, qs_library: x/crypto/ssh}
+    patterns:
+      - pattern: ssh.$K
+      - metavariable-regex:
+          metavariable: $K
+          regex: ^(KeyAlgoRSA|KeyAlgoRSASHA256|KeyAlgoRSASHA512|KeyAlgoDSA|KeyAlgoECDSA256|KeyAlgoECDSA384|KeyAlgoECDSA521|KeyAlgoED25519|InsecureCertAlgoDSAv01|KexAlgoECDH256|KexAlgoECDH384|KexAlgoECDH521|KexAlgoCurve25519SHA256|KexAlgoDH14SHA256|KexAlgoDH14SHA1|KexAlgoDH1SHA1)$

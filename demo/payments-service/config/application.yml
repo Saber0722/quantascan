@@ -1,0 +1,4 @@
+security:
+  jwt:
+    algorithm: RS256
+    issuer: payments-service

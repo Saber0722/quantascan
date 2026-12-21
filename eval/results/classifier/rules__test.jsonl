@@ -1,0 +1,481 @@
+{"id": "deec55be6a55", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5907777f9089", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4e6131abfcd4", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7103f2e57a68", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "83ea0a0052f4", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c84c298997b0", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "970bbeec8904", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2c5deddf1331", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "366fdb342d85", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "715515559c53", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c666bc9afdc8", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6db01a1e935f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2eb8d5161279", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1435eeabb587", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d0749569cae0", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d92c3b756e74", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9b1393e010ce", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ec3c50da1aa4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2650980a45e1", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7cb8e1e188fb", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4756a12722e0", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7c0d73f2e9a0", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "63ef3f6e3d9c", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "61e781b16396", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5e8643a02a26", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5d4fdf100957", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ea9802122f6d", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e1703591e1b6", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "83465df75f64", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "606f6c131740", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8cc7a623e2b3", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "910550c38ab8", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "11714b9a8daf", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e7ad340a0719", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "41cc182c28ad", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7e318b8de028", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fcad6f9a1aa4", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e04b5a0e9242", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e8601482cbc5", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0df316ebd04d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ae6e4f3a5b77", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f0766b6ef3e9", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8de8e8de5055", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "49ef22d0762e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0be971ad07be", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "459dbddcdea4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "39ca01ebfb06", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ec2b97cb6509", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b176824b8e73", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a637b5105360", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a738d88f13f9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d4aecd954962", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "14bc42642cae", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3cd5208ea7c3", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3c36e5cdd870", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2c385138d4c3", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c141b09e94a1", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0ae003f3eedd", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ea86c4fa84c1", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7723194563c2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ab6a4a619648", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "45f2092e738f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0ce01c6a0659", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2790c96f4545", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b06603199a53", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b28314dda640", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "caf2b2e89057", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "93f35a8353e9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3b92427ab894", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e76790517e27", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0693778e5cce", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f5b669dfdeec", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "019c6d895094", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "36f99fe93542", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "29692914a866", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b0765d1a2d5c", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "17618d81213d", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "27064dfbd8f4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "db2529f9bb7e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "acd819e01d84", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0f4788566d96", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "eabccb105ba7", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9bc786201caa", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f78bddd432ae", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b9d3a413106c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e61f7df77a9b", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3d4a9a5c2d9a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5ad01eeadcc8", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7b652788ed6b", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4868195da718", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dc0e85be22c8", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "eba2c4505992", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "832136ec93f3", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ec824a615d02", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b7840a7299cb", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bd979e9d68c0", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fc76a1bc5972", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "aab9c41b718e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "204a1c7354c3", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "99b216ee9b15", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e5c2eb7adeb4", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "18b889caa2bd", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cb27172acbbb", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c642b693807b", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8fe8498037b8", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fd62bc3093d7", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ecec6b22c2cf", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d0e5bf4e4f47", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1dfb269a11e4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "96ed662227be", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "535fe117258b", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8ce0811d9feb", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bb9e6bedbd29", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1664db50d3a9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3dd9a87edd7f", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b48c935a3da7", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "aa07ea3d84c7", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2f295b1e1e0e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "411c3a04a9a5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c2aecb08f6e3", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6c8e895f46f3", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5a251bf1b374", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "46b4880d04bc", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e8923d61453f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "704651008bb2", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e3fd64071659", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5a461b583cf3", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bc8f8d7fe7c5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "22a3da24e7ed", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2d96417736e8", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b1c56ee4eaaa", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "627374a6371d", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2ae9af3a1670", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9c5609150014", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bf6cf2666c61", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "31d0c79ec2d6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "896d75778c53", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a7589531d7f3", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e31939c3abc3", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "df1ca7031db7", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2aea3444c50d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "791ac3c48d7b", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d662b642052a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "16ccf69b96d0", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2ecb412ce6fb", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7147c606bd31", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dd4591d40f96", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7f495f21bfbf", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6862b5986ebf", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2df0cc1a6389", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8c295e2c5101", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cff2ea0dde93", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b77c257b27a7", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ffa6d4045997", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d548d22fb01e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "efc9db356656", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8ce12e94cb56", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "59be0980a1af", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2d2f3054f670", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4de11fcd2ccc", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2ec9d9365f73", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c822adbcfaaa", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c917c8b9b804", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c7b7bee28591", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1ca35080d61a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d6e878302a5a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "46cbb0962f03", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "371ecfd47549", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9f66db0719f9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "61e4c78304f5", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9630f3fb62da", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "296fdd19c3d2", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8c743e541191", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f2d67b0265c9", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "288c938ab79d", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4f442c5b5521", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0bc67c9fe924", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7ed841589434", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "575f08339724", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "04793414774a", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f246322b9851", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e9d15d663c88", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9b72d8265cd8", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4d6e4a1fe4a8", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b88a8fa1fd53", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7d8f6d6cc999", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "70ad7e63063b", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "32c9d3835ee7", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3afbf3ceb896", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "23d691c32ece", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "683411372218", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fb6e7d166bd4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "29bc550112ca", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fb0106059f25", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4eb74b617bb5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fc4c7c3bba2b", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f77e9e4a592b", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e869c30882f2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c78efd5f2a27", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b86e471d3e34", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3317f52966a1", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dacb3abac115", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f6becccad156", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "eee978660b44", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "176763c35677", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cc7ca2d5e54a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9631581df4a1", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d9eede63ad74", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bd9c17e8fd3c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1b8ac1c35dce", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6dedf5b35cd2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5fa0d4a41566", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "958a47ec6fcd", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ff2b8d505d4b", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "63874c9b781d", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "992c784f61fa", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "705d8b44d10d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8ddffa683616", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "256790fa187d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "147763242804", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8a59fc09afea", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f23a886c6eb4", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0c6a4595ec9c", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bd6227205d19", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b46ec6b5596c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "141d64287ede", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "13d188da091d", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b9ba1b066410", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bebfa8ee0244", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e9d46c5372e8", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "44d4024afb0e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2fa824532145", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5ed7a2cbd3fc", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e571288ee9bb", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ba050d4c7bea", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c9356193f768", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3e6b2ae6dfcd", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "20e27cd5df10", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b15af5beb00e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3ba406f2969d", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cb7b3d54001c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "83eaeca6b027", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0ae8ed78037f", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dbc67f5c3d99", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b49d9f9704a9", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "84f999d5ea1a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0ecea1853573", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "edc6a5229897", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e69e47d308b3", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dfffba6fc298", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ace4d6e5178a", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3097521f2057", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "23708deed7f0", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ebed7121d71e", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d05f41f9c829", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4f987717b044", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e05398e0cad1", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ad7cccfda363", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f603addb889d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "34d5cbf24196", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d86c83f8d434", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d375c3c4ffdb", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "52637821ca9e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "33c9092c5cc3", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "76281f731b9a", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a0108c18ed09", "role": "docstring", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b3031d1abd1d", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b8b689c136e5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0d3e60f64436", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "708fabf7f98f", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d2062ab9644f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "94ff5eb9aafa", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d7ebf2c4995f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "74ab8f902040", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "889aceadcfe6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fc7acc3f9e35", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "80f1833a03f1", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1b32b016b495", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1c1759b8bce2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1e31080944df", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "550aae6b571c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "65fce41b76ce", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bef52ea6e093", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "874fd606bc2a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "59cb62693f19", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "12175995a4a9", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "66144b3d9c7c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "64cce7fd4c63", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "383687594b16", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4ecc5f3f516d", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c17bedccbea5", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "da6f93f8c8ac", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "41d121261113", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dfce08ef2681", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7cb6d21f716e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "526dac71358d", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f756ef1635c9", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3f48373f7d54", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bae60388a649", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9d2ba6316e3b", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4fc0f4e0450b", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "301fed5cce31", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e86cc36dfca6", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "70d70a8cc1e3", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5163f0e3a92f", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c9da9354bb94", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f4d6dec339cb", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6401e6ae9fd6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7082cd5220dd", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "db3f07fc3185", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a3f657c5a239", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "38bf4c8e7cbe", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b8dd84324604", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fd25451517c2", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "21f5a8f0e2bf", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "74846b092bdb", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4ad122fc1dd4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "42e48becd05c", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "99d4a2b583ed", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "07e427250324", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c95aee72ec4c", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "86637a8f8c7c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3f87200e411b", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "59a08c10062f", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0ddd4473d219", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e8b0d7cf871e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "280e0f454339", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "170ebc346aba", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "98521279ff50", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b9514d177191", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d9de5603fa5d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "23cf463a9f31", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "39dcf169f690", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "00add3788515", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7b4fcac96238", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "669a85f0fdc2", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "de7c66ac856a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cd5410e60e1e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2fe2f76348d6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0bf571efb400", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "09ee51d2d04a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2292f3ad4be9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9cabe243c381", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5a47d8392109", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7686c8aa425a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d3908b29e4be", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fb15f3a9a6cc", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b8a502feed1a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3bb5e3c1f819", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6eb90e127df5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c3100be66dd5", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "baaab04e90f4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f064d3a919e9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c8edeed6f2d1", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4a92b8034dab", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7a322fbefaf4", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "99d8e99093ec", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "49c03d3cc30f", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fe554c076a2d", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8cb35285c645", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "90ecddd34976", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "85110aa78a1e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b8ab91f2b5d3", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "66bbc3a8199e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "06e6b4b8ebb7", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5c0479a2af6d", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a64d65f20c37", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dcf20bcf9abc", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9a455e00f5a6", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c5df76ee3be9", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "82165b162c22", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0fed16b25fe2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f505574372f6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "fae399cdf760", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "58434e08dfab", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "aefbb66c34a0", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "32f72caedd2f", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d3b538861b8d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0ccc226f09fd", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "88ac639d7946", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cc4560c6e106", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "97d87cc9dbda", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "35542b16b8b8", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6073d24f4001", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0194d4b3cc42", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a7181a593d27", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "9783e06b4684", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7c8fae52e8fa", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f337a831230d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6181d314dc21", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e7139871b84c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6c6c445c016c", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2b18508ee51f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f14eddbea97c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d2c7df1bf6b7", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a499ba4d3fe5", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8efc59a42b1d", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2ab841deb1e4", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "92614acda34f", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "8ed94555793b", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "17ed7e837c92", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "589f206e5fa1", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "08a4fdb6ba47", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5e98c20fdac1", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "957fe9f557a6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d1762ee791cc", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ae2545020e15", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5b3c0ccf2b11", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "15942885c5ed", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b9f4fa8223ce", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "db94a0333eb5", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5e020fad3267", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ce867332a8c4", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "25f3c546fdc5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "05835cd5a1a4", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c291d0741ac1", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0846378cc22c", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "2dcc29eeeff6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b5a64060f0c3", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5e204eacde33", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b014f1e81347", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "430bfe759b9f", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d8f4131eed08", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a8cfc6992c28", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "93addc2c0b4f", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a116ae611e7a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "cfe04ae17936", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f5d62a00825d", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "884129924f3d", "role": "comment", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "f2abef73afa8", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1cb26821afd5", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "69950add1aa2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "80efdeefeea5", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "edf5c31fa077", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d2da21206ab3", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a5838cc91494", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "14d69061bf71", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "075af6e21956", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b0473c8e7103", "role": "comment", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a comment", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b98816988526", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "be9c798124d7", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3442ec42142b", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b258e9c3ac9f", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b50a6380a780", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "da140404a538", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "4d20303cc828", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b038501309f6", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "067d4246ceb2", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d2d76fbea670", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "94d6f2146f71", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c5fc9eb1f33a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "3b1253df2d4c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "c1acbdab0c64", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "a77c6930bc4e", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "0c5fe7168c8a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "5c06e7bf2638", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "80b43c13db4a", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "dc397c8c8c2c", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "162f931ddb5b", "role": "import", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "962fb1f122e8", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "65c94b98a0cc", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ec81e62a243e", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "7689d462cd21", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "ed63da1a6092", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "529506e3f0c6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "efa7080dbf00", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d53492ec8726", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "e3f08e80bf1d", "role": "import", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "98998ea90c20", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "1f638dd9a5f6", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "402ca579b023", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "587b0430ddce", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "622a5dacfc82", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "6275e3388b85", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "41601c981268", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "eb0c24c5e62b", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bac8d9c1e6f7", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "b2c442872409", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d51365a4091a", "role": "docstring", "label": "FP-Context", "confidence": 0.9, "rationale": "flagged line is a docstring", "stage": "lexical", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "bf3100bf65ae", "role": "code", "label": "TP", "confidence": 0.6, "rationale": "no rule fired; kept", "stage": "rules-default", "model": null, "latency_s": 0.0, "evidence": []}
+{"id": "d66012e4bc76", "role": "code", "label": "FP-Test", "confidence": 0.95, "rationale": "file is on a test path", "stage": "test-path", "model": null, "latency_s": 0.0, "evidence": []}
